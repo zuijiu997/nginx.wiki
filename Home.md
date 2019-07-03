@@ -6,3 +6,4 @@
 [nginx安装kafka](https://juejin.im/post/5c00ff096fb9a04a053f67ce)<br>
 [nginx安装kafka插件时报错处理](http://www.voidcn.com/article/p-zclqrkde-brv.html)<br>
 [在原有的nginx上安装lua模块](https://blog.csdn.net/z960339491/article/details/80915239)<br>
+[nginx+lua+kafka](https://hot66hot.iteye.com/blog/2291916)<br>
