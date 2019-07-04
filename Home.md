@@ -8,3 +8,4 @@
 [在原有的nginx上安装lua模块](https://blog.csdn.net/z960339491/article/details/80915239)<br>
 [nginx+lua+kafka](https://hot66hot.iteye.com/blog/2291916)<br>
 [小程序埋点](https://www.2cto.com/kf/201901/794003.html)<br>
+[小程序埋点](https://blog.csdn.net/qq_40126542/article/details/85276414)<br>
